@@ -1,0 +1,40 @@
+body {
+  background-color: #121212;
+  color: #ffffff;
+}
+
+h1 {
+  color: #00d4ff;
+}
+
+/* Tarjetas */
+.card {
+  background-color: #1e1e1e;
+  border: none;
+  border-radius: 12px;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card img {
+  border-radius: 12px 12px 0 0;
+}
+
+/* ⭐ Puntuación */
+.score {
+  color: #00ff99;
+  font-weight: bold;
+}
+
+/* 🔥 ARREGLO IMPORTANTE (textos visibles) */
+.card h5 {
+  color: #ffffff;
+  font-weight: bold;
+}
+
+.card p {
+  color: #b3b3b3;
+}
