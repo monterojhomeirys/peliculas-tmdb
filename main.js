@@ -1,4 +1,4 @@
-const API_KEY = b9bf467bb475af415277ec39b27b5b1a;
+const API_KEY = "b9bf467bb475af415277ec39b27b5b1a";
 const BASE_URL = "https://api.themoviedb.org/3";
 const IMG = "https://image.tmdb.org/t/p/w500";
 
